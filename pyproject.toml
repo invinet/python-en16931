@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling", "hatch-vcs"]
+build-backend = "hatchling.build"
+
+[project]
+name = "en16931"
+version = "0.2"
+description = "A Python 3 package to parse, generate and manage the EN16931 Invoice format"
+readme = "README.rst"
+license = { file = "LICENSE.txt" }
+authors = [{ name = "Invinet Sistemes", email = "jtorrents@ingent.net" }]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+]
+requires-python = ">= 3.8"
+dependencies = [
+    "requests",
+    "py-money",
+    "Jinja2",
+    "lxml",
+]
+
+[project.urls]
+Homepage = "https://github.com/invinet/python-en16931"
+Documentation = "https://invinet.github.io/python-en16931/"
+Source = "https://github.com/invinet/python-en16931"
+Tracker = "https://github.com/invinet/python-en16931/issues"
+
+[project.optional-dependencies]
+docs = [
+    "sphinx",
+]
+dev = [
+    "mypy",
+    "ruff",
+]
+test = [
+    "pytest>=8.3",
+    "pytest-cov",
+    "codecov",
+]
+
+[tool.hatch.envs.default]
+installer = "uv"
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/en16931",
+]
+exclude = []

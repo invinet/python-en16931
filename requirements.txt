@@ -1,8 +1,0 @@
-codecov
-Jinja2
-lxml
-pytest
-pytest-cov
-py-money
-requests
-Sphinx

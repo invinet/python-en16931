@@ -8,6 +8,9 @@ tmp/*
 *.pyc
 __pycache__/*
 
+# uv stuff
+uv.lock
+
 # py.test stuff
 .cache/*
 
@@ -16,3 +19,5 @@ __pycache__/*
 
 # Vim swap files
 *.sw[op]
+
+.idea
